@@ -1,0 +1,1 @@
+#Create a new file and "two.txt" and write all the content of the main file which is not starting with the word "codingal".
